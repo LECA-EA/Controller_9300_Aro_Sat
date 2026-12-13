@@ -305,17 +305,3 @@ PantallaDWIN.h	Maestro	Controlador de pantalla táctil HMI DWIN DMG80480C043_01W
 •	Configuración Inicial: En el primer encendido, conectarse a la red Wi-Fi generada por el Nodo Maestro (SSID: "CONTROLLER 9300 ARO/SAT", IP 192.168.0.4), introducir las credenciales de la red local, la IP fija del Nodo Esclavo y pulsar "Guardar y Reiniciar", seguido de "Enviar configuración al Esclavo" una vez conectados ambos equipos a la LAN.
 ________________________________________
      
-INA228					ADS1115			BNO085
-   
-AHT20+BMP280						MCP23017
-   
-TCA9555							NEMA17+Reductora Helicoidal, freno 100Kgr
-
-  			 
-Encoder HN102-36E-6 				8 Relés aislados Optoacomplador, 3,3 V 5V 12V 24V tarjeta IO
-   
-DWIN DMG80480C043_01WTC						ESP32S3 N16R8
-   
-Regulador DC-DC 4-48v 	          3.3v 10A 			Medidor de viento y dirección 0-360º RS485 Modbus RTU
-
-
