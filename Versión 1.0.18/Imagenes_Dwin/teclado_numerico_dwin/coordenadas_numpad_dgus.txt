@@ -1,0 +1,20 @@
+=== COORDENADAS TECLADO NUMÉRICO (340 x 380 px) ===
+Si centras el popup en pantalla (800x480), su esquina superior izquierda es: X=230, Y=50
+VISOR NUMÉRICO -> Local: (18, 48, 244, 88) | Pantalla: (248, 98, 474, 138)
+TECLA CLR      -> Local: (256, 44, 326, 92) | Pantalla: (486, 94, 556, 142)
+
+Tecla '7     ' -> Local: ( 14, 104,  86, 163) | Pantalla: (244, 154, 316, 213)
+Tecla '8     ' -> Local: ( 94, 104, 166, 163) | Pantalla: (324, 154, 396, 213)
+Tecla '9     ' -> Local: (174, 104, 246, 163) | Pantalla: (404, 154, 476, 213)
+Tecla '⌫     ' -> Local: (254, 104, 326, 163) | Pantalla: (484, 154, 556, 213)
+Tecla '4     ' -> Local: ( 14, 171,  86, 231) | Pantalla: (244, 221, 316, 281)
+Tecla '5     ' -> Local: ( 94, 171, 166, 231) | Pantalla: (324, 221, 396, 281)
+Tecla '6     ' -> Local: (174, 171, 246, 231) | Pantalla: (404, 221, 476, 281)
+Tecla '-     ' -> Local: (254, 171, 326, 231) | Pantalla: (484, 221, 556, 281)
+Tecla '1     ' -> Local: ( 14, 239,  86, 298) | Pantalla: (244, 289, 316, 348)
+Tecla '2     ' -> Local: ( 94, 239, 166, 298) | Pantalla: (324, 289, 396, 348)
+Tecla '3     ' -> Local: (174, 239, 246, 298) | Pantalla: (404, 289, 476, 348)
+Tecla '.     ' -> Local: (254, 239, 326, 298) | Pantalla: (484, 289, 556, 348)
+Tecla 'CANCEL' -> Local: ( 14, 306,  86, 366) | Pantalla: (244, 356, 316, 416)
+Tecla '0     ' -> Local: ( 94, 306, 166, 366) | Pantalla: (324, 356, 396, 416)
+Tecla 'OK    ' -> Local: (174, 306, 326, 366) | Pantalla: (404, 356, 556, 416)
